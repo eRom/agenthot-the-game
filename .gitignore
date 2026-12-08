@@ -1,10 +1,7 @@
-graft/.cache/
 _memory_/ONBOARD.md
 .superpowers/
 .DS_Store
 
-# graft's local graph cache — regenerable, not committed (run `graft build`).
-/graft/
 node_modules/
 dist/
 # Lien vers le projet Vercel et site construit par `vercel build` (identifiants locaux, jamais commités)
@@ -25,3 +22,10 @@ videos/agenthot-intro/renders/
 videos/agenthot-intro/public/
 videos/agenthot-intro/assets/captures/
 videos/agenthot-intro/snapshots/
+.impeccable/
+rendu-simule/
+docs/superpowers/idea/screenshots/
+docs/superpowers/idea/Gemini_Generated_Image_43l3lp43l3lp43l3.jpeg
+docs/superpowers/idea/Seedream-5.0-Pro.md
+docs/superpowers/idea/Lyria-prompt-guide.md
+.vercel

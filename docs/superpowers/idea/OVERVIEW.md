@@ -50,7 +50,7 @@ Chaque niveau est un puzzle mortel de 5 à 15 secondes. L'échec est immédiat, 
 
 ---
 
-## 3. Pile Technique "Anti-Overkill" (Pure Web)
+## 3. Pile Technique : proposition (Pure Web)
 
 Pour respecter le principe d'efficacité maximale sans usine à gaz, nous écartons les frameworks lourds et optons pour une stack chirurgicale :
 
@@ -65,7 +65,7 @@ Pour respecter le principe d'efficacité maximale sans usine à gaz, nous écart
 
 ---
 
-## 4. Architecture Globale du Projet
+## 4. Architecture Globale du Projet : proposition
 
 Le moteur repose sur une séparation nette entre le temps d'horloge réel du navigateur et le temps de simulation du monde virtuel :
 
